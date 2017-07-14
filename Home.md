@@ -2,7 +2,7 @@
 
 This "beta" area contains suggestions for further improvements and features to the specification. Many are fit for initial implementation, and some have been transferred here from the original specification in order to focus the specification on the core feature set.
 
-Please use [[Issues]] on this repository for discussions and suggestions related to Beta features.
+Please use [issues](https://github.com/openactive/realtime-paged-data-exchange/issues) on this repository for discussions and suggestions related to Beta features.
 
 # Transport
 
