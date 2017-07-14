@@ -1,3 +1,5 @@
+## AMQP
+
 [OASIS AMQP](http://www.amqp.org/) (RabbitMQ et. al.) provides a two way channel for events which includes buffering and multiple connections to increase throughput.
 
 As with Server-sent events, only the `<item>` from the `<response>` is required to be sent in the message, as AMQP makes the explicit paging redundant.
