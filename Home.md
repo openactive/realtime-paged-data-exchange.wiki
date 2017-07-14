@@ -2,6 +2,8 @@
 
 This "beta" area contains suggestions for further improvements and features to the specification. Many are fit for initial implementation, and some have been transferred here from the original specification in order to focus the specification on the core feature set.
 
+Please use [[Issues]] on this repository for discussions and suggestions related to Beta features.
+
 # Transport
 
 These transport options cover different levels of complexity and data volume. Note that in all cases polling must be implemented to support a full cache refresh and data download. The real-time transport mechanisms work alongside infrequent polling to keep the data current.
