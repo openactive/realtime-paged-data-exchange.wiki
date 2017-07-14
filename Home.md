@@ -1,6 +1,6 @@
 ## Realtime Paged Data Exchange Working Beta
 
-This "beta" area contains suggestions for further improvements and features to the specification. Many are fit for initial implementation, and some have been transferred here from the original specification in order to focus the specification on the core feature set.
+This "beta" area contains features pending addition to the core specification that are still being tested in the wild. Many are fit for initial implementation, and some have been transferred here from the original specification in order to focus the specification on the core feature set.
 
 Please use [issues](https://github.com/openactive/realtime-paged-data-exchange/issues) on this repository for discussions and suggestions related to Beta features.
 
