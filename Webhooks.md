@@ -36,3 +36,7 @@ Example payload for the webhook:
 ```
 
 Note that the "next" from the response is not required here. Instead, from and after should be stored for each client of the server, in order that the server is able to send the relevant next page to each client.
+
+### Multicast Scenarios
+
+When a number of clients are registered, the server can aggregate the demand - synchronising the responses and pushing out a single page to all clients.
