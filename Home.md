@@ -6,14 +6,14 @@ Please use [issues](https://github.com/openactive/realtime-paged-data-exchange/i
 
 ## Transport
 
-These transport options cover different levels of complexity and data volume. Note that in all cases polling must be implemented to support a full cache refresh and data download. The real-time transport mechanisms work alongside infrequent polling to keep the data current.
+These transport options cover different levels of complexity and data volume. Note that in all cases polling must be implemented to support a full cache refresh and data download.
 
 In the case of real time transport failure, a production client implementation can fall back to polling.
 
 
 Transport Options              | Advantages                                                                                              | Disadvantages                                                                       | Primary Use Case
 ------------------------------ | ------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | --------------------------------------------------------------------------------
-[[Polling]] (Simple download)      | Simple to implement                                                                                     | Does not provide a real-time feed, and heuristic polling will result in patchy sync | Full cache refresh (also can be used in isolation for prototype implementation).
-[[Webhooks]] (Real-time)           | Less traffic than polling, more server-side control, allows for real-time, uses standard REST interface | Uses many high-latency connections                                                  | Basic production implementation
-[[Server-Sent Events]] (Real-time) | Optimisation over webhooks as uses one connection, so can handle higher volume                          | Requires additional libraries                                                       | High volume production implementation
-[[AMQP]] (Real-time)               | Pages can be handed off to the queue to facilitate even higher volume than Server-Sent Events           | Requires additional infrastructure                                                  | Very high volume production implementation
+[[Polling]] (Near real-time)      | Simple to implement, can scale cheaply via CDN, near real-time                                                                                    | Requires System 2 to build harvesting infrastructure | Full cache refresh, near real-time sync, high volume implementation
+[[Webhooks]] (Real-time)           | Allows for real-time, uses standard REST interface | Uses many high-latency connections                                                  | Basic implementation
+[[Server-Sent Events]] (Real-time) | Optimisation over webhooks as uses one connection, so can handle higher volume                          | Requires additional libraries                                                       | High volume implementation
+[[AMQP]] (Real-time)               | Pages can be handed off to the queue to facilitate even higher volume than Server-Sent Events           | Requires additional infrastructure                                                  | Very high volume implementation
